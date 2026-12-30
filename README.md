@@ -35,13 +35,14 @@ A modern, responsive e-commerce web application built with **Vanilla HTML5, CSS3
 
 1. Clone or download this repository:
 
-       git clone https://github.com
+   git clone:  https://github.com/muhammadfarooq195/apple-store-ecommerce.git
 
 2. Open the project folder and launch `index.html` directly in any modern web browser (or via VS Code Live Server).
 
 ## 🌐 Live Demo
 
-- Deployed via GitHub Pages (Add your live link here after deployment)
+- **Live Website:** [Apple Store E-Commerce](https://muhammadfarooq195.github.io/apple-store-ecommerce/)
+
 
 ## 👨‍💻 Author
 
