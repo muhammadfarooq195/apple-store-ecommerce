@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apple Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="header" id="header">
+      <a href="#home" class="logo">
+        <i class="fa-brands fa-apple"></i>
+        <span>Apple Store</span>
+      </a>
+      <nav class="navbar" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#footer">Footer</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Open Shopping Cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+      <div class="cart-header">
+        <h2>Your Products</h2>
+        <button type="button" class="close-cart-btn" id="closeCartBtn" aria-label="Close Cart">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItemsContainer"></div>
+      <div class="cart-footer">
+        <p class="cart-total">Total: PKR-<span id="cartTotal">0.00</span></p>
+      </div>
+    </aside>
+    <section class="hero" id="home">
+      <div class="slides" id="heroSlides">
+        <div class="slide">
+          <img src="images/hero-macbook.png" alt="MacBook Air" />
+          <div class="slide-content">
+            <h1>MacBook Air</h1>
+            <p>The thin and powerful laptop redefined.</p>
+            <button type="button" class="btn-liquid" onclick="location.href='#about'">
+              <span class="droplet droplet-left"></span>
+              <span class="droplet droplet-right"></span>
+              <span class="btn-content">
+                <i class="fas fa-droplet"></i>
+                Learn More
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="images/hero-iphone.jpg" alt="iPhone 18 Pro Max" />
+          <div class="slide-content">
+            <h2>iPhone 18 Pro Max</h2>
+            <p>Pro. Beyond.</p>
+            <button type="button" class="btn-liquid" onclick="location.href='#about'">
+              <span class="droplet droplet-left"></span>
+              <span class="droplet droplet-right"></span>
+              <span class="btn-content">
+                <i class="fas fa-droplet"></i>
+                Learn More
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="images/hero-watch.jpg" alt="Apple Watch Series 12" />
+          <div class="slide-content">
+            <h2>Apple Watch Series 12</h2>
+            <p>The future of health on your wrist.</p>
+            <button type="button" class="btn-liquid" onclick="location.href='#about'">
+              <span class="droplet droplet-left"></span>
+              <span class="droplet droplet-right"></span>
+              <span class="btn-content">
+                <i class="fas fa-droplet"></i>
+                Learn More
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="slider-arrow prev-arrow" id="prevSlideBtn" aria-label="Previous Slide">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button type="button" class="slider-arrow next-arrow" id="nextSlideBtn" aria-label="Next Slide">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+      <div class="slider-indicators" id="sliderIndicators">
+        <span class="indicator active" data-index="0"></span>
+        <span class="indicator" data-index="1"></span>
+        <span class="indicator" data-index="2"></span>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="section-header">
+        <span class="section-tag" data-aos="fade-down">About</span>
+        <h2 data-aos="fade-down" data-aos-delay="100">Discover Innovation with Apple</h2>
+        <p data-aos="fade-up" data-aos-delay="200">Apple redefines technology with its groundbreaking devices, delivering seamless performance, exquisite design, and an unparalleled user experience. Explore the iconic products that have shaped the world of technology.</p>
+      </div>
+      <div class="about-card">
+        <h3 data-aos="fade-down" data-aos-delay="100">MacBook Air</h3>
+        <div class="about-card-body">
+          <div class="about-image" data-aos="flip-left" data-aos-delay="200">
+            <img src="images/about-macbook.jpg" alt="MacBook Air" />
+          </div>
+          <div class="about-features" data-aos="fade-left" data-aos-delay="300">
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-bolt icon-gold"></i><span>M-series Chip</span></div>
+              <p>Unparalleled performance and efficiency with Apple's own M-series silicon.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-laptop icon-dark"></i><span>Ultra-Thin Design</span></div>
+              <p>A sleek design that's easy to carry and comfortable to use anywhere.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-battery-full icon-green"></i><span>All-Day Battery Life</span></div>
+              <p>Work, create, and explore all day without needing to recharge.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-display icon-dark"></i><span>Retina Display</span></div>
+              <p>A high-resolution display that brings visuals to life with stunning detail.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-lock icon-gold"></i><span>Advanced Security</span></div>
+              <p>Built-in security features like Touch ID to keep your data safe.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-card">
+        <h3 data-aos="fade-down" data-aos-delay="400">iPhone 18 Pro Max</h3>
+        <div class="about-card-body reverse">
+          <div class="about-image" data-aos="flip-right" data-aos-delay="500">
+            <img src="images/about-iphone.jpg" alt="iPhone 18 Pro Max" />
+          </div>
+          <div class="about-features" data-aos="fade-right" data-aos-delay="600">
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-battery-three-quarters icon-green"></i><span>A20 Pro Chip</span></div>
+              <p>Superfast and energy-efficient, making your iPhone 18 Pro Max more responsive than ever.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-mobile-screen icon-dark"></i><span>Stunning Display</span></div>
+              <p>Experience colors and clarity with the 6.9-inch Super Retina XDR display.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-camera icon-dark"></i><span>Advanced Camera System</span></div>
+              <p>Capture every moment with a triple-lens camera setup including a 48 MP ultra-wide lens.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-globe icon-blue"></i><span>Wi-Fi 7</span></div>
+              <p>Faster download speeds and better connectivity with next-gen Wi-Fi 7.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-battery-full icon-green"></i><span>Enhanced Battery Life</span></div>
+              <p>Up to 30 hours of video playback with the energy-efficient A20 Pro chip.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-card">
+        <h3 data-aos="fade-down" data-aos-delay="700">Apple Watch Series 12</h3>
+        <div class="about-card-body">
+          <div class="about-image" data-aos="flip-left" data-aos-delay="800">
+            <img src="images/about-watch.jpg" alt="Apple Watch Series 12" />
+          </div>
+          <div class="about-features" data-aos="fade-left" data-aos-delay="900">
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-heart icon-red"></i><span>Health Monitoring</span></div>
+              <p>Track your heart rate, ECG, and blood oxygen with precision Series 12 sensors.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-person-running icon-dark"></i><span>Fitness Tracking</span></div>
+              <p>Monitor your workouts, steps, and calories with real-time metrics.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-triangle-exclamation icon-red"></i><span>Crash Detection</span></div>
+              <p>Automatic detection of accidents, sending help when you need it most.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-solid fa-droplet icon-blue"></i><span>Water Resistance</span></div>
+              <p>Fully waterproof for swim tracking and water-related activities.</p>
+            </div>
+            <div class="feature-pill">
+              <div class="feature-title"><i class="fa-regular fa-clock icon-dark"></i><span>Always-On Display</span></div>
+              <p>See the time and important metrics at a glance on a brighter Series 12 display.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="products-section" id="products">
+      <div class="products-top-banner">
+        <div class="products-header">
+          <p class="products-subtitle" data-aos="fade-down">Products</p>
+          <h2 class="products-title" data-aos="fade-down" data-aos-delay="100">SHOPPING HERE</h2>
+          <button type="button" class="add-product-toggle-btn" id="toggleAddProductBtn" data-aos="fade-up" data-aos-delay="200">Add Product</button>
+        </div>
+        <div class="add-product-form-wrapper" id="addProductFormWrapper">
+          <form class="add-product-form" id="addProductForm">
+            <h3 class="form-heading">Add New Product</h3>
+            <div class="form-group">
+              <input type="text" id="productNameInput" placeholder="Product Name" required />
+            </div>
+            <div class="form-group">
+              <input type="number" id="productQtyInput" placeholder="Quantity" min="1" required />
+            </div>
+            <div class="form-group">
+              <input type="number" id="productPriceInput" placeholder="Price" min="1" step="0.01" required />
+            </div>
+            <div class="form-group">
+              <label for="productImageFile" class="file-label">Upload Image or Enter URL:</label>
+              <div class="file-input-box"><input type="file" id="productImageFile" accept="image/*" /></div>
+            </div>
+            <div class="form-group">
+              <input type="url" id="productImageUrl" placeholder="Image URL (optional)" />
+            </div>
+            <button type="submit" class="submit-product-btn">Submit</button>
+          </form>
+        </div>
+      </div>
+      <div class="products-grid-area">
+        <div class="products-container">
+          <div class="products-search-bar">
+            <div class="search-box-wrapper" data-aos="fade-right" data-aos-delay="300">
+              <input type="text" id="productSearchInput" placeholder="Find Product Here..." />
+              <button type="button" id="productSearchBtn" aria-label="Search Products"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+          </div>
+          <div class="products-grid" id="productsGrid">
+            <div class="product-card" data-id="1" data-name="Macbook Air" data-price="96349.00" data-qty="6" data-image="images/macbook-air.jpg" data-aos="fade-up" data-aos-delay="100">
+              <div class="product-img-box"><img src="images/macbook-air.jpg" alt="Macbook Air" /></div>
+              <div class="product-info">
+                <h3 class="product-name">Macbook Air</h3>
+                <p class="product-qty">Quantity: <span>6</span></p>
+                <p class="product-price">PKR:<span>96349.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="2" data-name="iPhone 16pro max" data-price="49999.00" data-qty="9" data-image="images/iphone-16-pro-max.jpg" data-aos="fade-up" data-aos-delay="200">
+              <div class="product-img-box"><img src="images/iphone-16-pro-max.jpg" alt="iPhone 16pro max" /></div>
+              <div class="product-info">
+                <h3 class="product-name">iPhone 16pro max</h3>
+                <p class="product-qty">Quantity: <span>9</span></p>
+                <p class="product-price">PKR:<span>49999.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="3" data-name="Apple Airpods Max" data-price="169999.00" data-qty="10" data-image="images/airpods-max.jpg" data-aos="fade-up" data-aos-delay="300">
+              <div class="product-img-box"><img src="images/airpods-max.jpg" alt="Apple Airpods Max" /></div>
+              <div class="product-info">
+                <h3 class="product-name">Apple Airpods Max</h3>
+                <p class="product-qty">Quantity: <span>10</span></p>
+                <p class="product-price">PKR:<span>169999.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="4" data-name="Apple Magic Mouse 3" data-price="2499.00" data-qty="15" data-image="images/magic-mouse-3.jpg" data-aos="fade-up" data-aos-delay="400">
+              <div class="product-img-box"><img src="images/magic-mouse-3.jpg" alt="Apple Magic Mouse 3" /></div>
+              <div class="product-info">
+                <h3 class="product-name">Apple Magic Mouse 3</h3>
+                <p class="product-qty">Quantity: <span>15</span></p>
+                <p class="product-price">PKR:<span>2499.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="5" data-name="Airpod 3Gen" data-price="2899.00" data-qty="66" data-image="images/airpods-3gen.jpg" data-aos="fade-up" data-aos-delay="500">
+              <div class="product-img-box"><img src="images/airpods-3gen.jpg" alt="Airpod 3Gen" /></div>
+              <div class="product-info">
+                <h3 class="product-name">Airpod 3Gen</h3>
+                <p class="product-qty">Quantity: <span>66</span></p>
+                <p class="product-price">PKR:<span>2899.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="6" data-name="Apple iPad Pro" data-price="2499.00" data-qty="23" data-image="images/ipad-pro.jpg" data-aos="fade-up" data-aos-delay="600">
+              <div class="product-img-box"><img src="images/ipad-pro.jpg" alt="Apple iPad Pro" /></div>
+              <div class="product-info">
+                <h3 class="product-name">Apple iPad Pro</h3>
+                <p class="product-qty">Quantity: <span>23</span></p>
+                <p class="product-price">PKR:<span>2499.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="7" data-name="iphone 15 pro max" data-price="678499.00" data-qty="14" data-image="images/iphone-15-pro-max.jpg" data-aos="fade-up" data-aos-delay="700">
+              <div class="product-img-box"><img src="images/iphone-15-pro-max.jpg" alt="iphone 15 pro max" /></div>
+              <div class="product-info">
+                <h3 class="product-name">iphone 15 pro max</h3>
+                <p class="product-qty">Quantity: <span>14</span></p>
+                <p class="product-price">PKR:<span>678499.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="8" data-name="MT8 Ultra Smart Watch" data-price="7500.00" data-qty="28" data-image="images/mt8-watch.jpg" data-aos="fade-up" data-aos-delay="800">
+              <div class="product-img-box"><img src="images/mt8-watch.jpg" alt="MT8 Ultra Smart Watch" /></div>
+              <div class="product-info">
+                <h3 class="product-name">MT8 Ultra Smart Watch</h3>
+                <p class="product-qty">Quantity: <span>28</span></p>
+                <p class="product-price">PKR:<span>7500.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="9" data-name="Apple TV 4K HD" data-price="140969.00" data-qty="24" data-image="images/apple-tv-hd.jpg" data-aos="fade-up" data-aos-delay="900">
+              <div class="product-img-box"><img src="images/apple-tv-hd.jpg" alt="Apple TV 4K HD" /></div>
+              <div class="product-info">
+                <h3 class="product-name">Apple TV 4K HD</h3>
+                <p class="product-qty">Quantity: <span>24</span></p>
+                <p class="product-price">PKR:<span>140969.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="10" data-name="Apple TV 4K 3Gen" data-price="28999.00" data-qty="11" data-image="images/apple-tv-3gen.jpg" data-aos="fade-up" data-aos-delay="1000">
+              <div class="product-img-box"><img src="images/apple-tv-3gen.jpg" alt="Apple TV 4K 3Gen" /></div>
+              <div class="product-info">
+                <h3 class="product-name">Apple TV 4K 3Gen</h3>
+                <p class="product-qty">Quantity: <span>11</span></p>
+                <p class="product-price">PKR:<span>28999.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="11" data-name='Apple iMac Desktop 22"' data-price="150000.00" data-qty="7" data-image="images/imac-22.jpg" data-aos="fade-up" data-aos-delay="1100">
+              <div class="product-img-box"><img src="images/imac-22.jpg" alt='Apple iMac Desktop 22"' /></div>
+              <div class="product-info">
+                <h3 class="product-name">Apple iMac Desktop 22"</h3>
+                <p class="product-qty">Quantity: <span>7</span></p>
+                <p class="product-price">PKR:<span>150000.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+            <div class="product-card" data-id="12" data-name="Apple Mac Studio 2025" data-price="65499.00" data-qty="15" data-image="images/mac-studio.jpg" data-aos="fade-up" data-aos-delay="1200">
+              <div class="product-img-box"><img src="images/mac-studio.jpg" alt="Apple Mac Studio 2025" /></div>
+              <div class="product-info">
+                <h3 class="product-name">Apple Mac Studio 2025</h3>
+                <p class="product-qty">Quantity: <span>15</span></p>
+                <p class="product-price">PKR:<span>65499.00</span></p>
+                <div class="product-actions"><button type="button" class="buy-btn">Buy 1</button><button type="button" class="edit-btn">Edit</button><button type="button" class="delete-btn">Delete</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer" id="footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3 class="footer-heading">About Us</h3>
+            <p class="footer-about-text">Your one-stop store for the latest Apple products, including iPhones, MacBooks, iPads, and accessories.</p>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-heading">Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#products">Products</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-heading">Follow Us</h3>
+            <div class="footer-socials">
+              <a href="javascript:void(0);" class="social-fb" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+              <a href="javascript:void(0);" class="social-ig" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="javascript:void(0);" class="social-tw" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+              <a href="javascript:void(0);" class="social-yt" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-heading">Newsletter</h3>
+            <form class="footer-newsletter-form" id="newsletterForm">
+              <input type="email" id="newsletterEmail" placeholder="Enter your email" required />
+              <button type="submit">Subscribe</button>
+            </form>
+            <p class="newsletter-msg" id="newsletterMsg"></p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Apple Store | Designed By Muhammad-Farooq</p>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true,
+        offset: 50,
+        easing: 'ease-out',
+        delay: 0,
+      });
+    </script>
+  </body>
+</html>
